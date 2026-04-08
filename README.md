@@ -59,7 +59,7 @@ I focus on **building systems, not just features**.
 ## 🌐 Connect With Me
 
 - 🌍 Portfolio: (add later)
-- 💼 LinkedIn: (add link)
+- 💼 LinkedIn: [(add link)](https://www.linkedin.com/in/lovepreet-singh-689412264/)
 
 ---
 
